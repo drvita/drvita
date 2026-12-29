@@ -25,4 +25,5 @@ Python · FastAPI · LangChain · React · Node.js · PostgreSQL/MySQL · Docker
 
 ## Contact
 
+- [Portfolio](https://chavagalindo.site)
 - [LinkedIn](https://www.linkedin.com/in/salvadorgonzalez-data/)
